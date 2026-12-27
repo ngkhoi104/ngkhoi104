@@ -3,13 +3,19 @@
 - i'm Nguyen Khoi Nguyen
 - currently an ongoing third year AI student at National Economics University, based in Hanoi, Vietnam
 - interested in learning and researching about AI in general, particularly predictive modelling and solving practical problems
-- specialized in building with python and its ML libraries (tensorflow, pytorch, scikitlearn)
-- currently open for research and internship opportunities 
+- specialized in building solutions with python and its ML libraries (tensorflow, pytorch, scikitlearn)
 
 # things i've done
-- Built a transfer-learning approach using MobileNetV2 to classify AI-generated and real images from a public dataset known as CIFAKE, using the existing CIFAR-10 dataset and Stable Diffusion to generate fake images. This model achieved a 0.95 score across all classification metrics.
-- Conducted a research in predicting next day sleep debt using regression models and cross-validation fine-tuning, while only using behavioral data. The models have explained and achieved an approximate 60% accuracy and is only limited by lack of demographic and physiological data.
-- Contributed and deployed a web application on Vercel for booking slots at sport venues across Hanoi for a software engineering project
-- Contributed and deployed a small weather forecasting website on Render for a web design course
-- Created a small school management system on Streamlit 
-- [Ongoing] Building a calculator tool on Streamlit that does basic arithmetic and complex math operations
+| Project | Link | Details |
+| --- | --- | --- | 
+| Sports Venue Booking System (Software Engineering Course) | https://github.com/SE-FDA-NEU/G9_AI66A_SE | A time-slot booking system for sports venues across Hanoi. This application demonstrates software engineering principles in practice such as CI/CD, software testing and detailed documentation, and is currently live on Vercel for anyone to test. |
+| A Deep Learning Approach for Classifying Real and AI-Generated Images (Deep Neural Networks Course) | https://github.com/ngkhoi104/PROJECT_GROUP09 | A project that evaluates whether modern convolutional neural networks can classify real and AI-generated images. This project used 3 different approaches and a dataset with 120,000 images. |
+| Quantifying the Impact of Evening Digital Habits and Physical Activity on Next-Day Fatigue: Predictive Modeling and Feature Importance Analysis (Data Visualization Course) | https://github.com/ngkhoi104/visualization_finals | A research project about applying machine learning techniques in understanding sleep patterns in a biophysically-simulated dataset, as well as demonstrating the ability to communicate findings and data understanding via visualizations. | 
+| Weather and AQI Dashboard (Web Design and Programming course) | https://github.com/Thanh-dev-192006/Group_7_Web_Design | A simple web application that that display weather statistics and predictions. The web uses free APIs, so entering the live website can display errors due to running out of requests. |
+| Calculator (solo project) | work in progress | A small calculator app made in Streamlit. Currently still under development. | 
+
+# what i am looking for
+- internship opportunities in AI engineering or development
+- researching at labs or institutions
+- software development
+
