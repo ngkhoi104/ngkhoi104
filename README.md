@@ -14,6 +14,11 @@
 | Weather and AQI Dashboard (Web Design and Programming course) | https://github.com/Thanh-dev-192006/Group_7_Web_Design | A simple web application that that display weather statistics and predictions. The web uses free APIs, so entering the live website can display errors due to running out of requests. |
 | Calculator (solo project) | work in progress | A small calculator app made in Streamlit. Currently still under development. | 
 
+# what i am capable of
+- cooperative and open in team environments
+- capable of working under pressure
+- curious and always learning new things
+
 # what i am looking for
 - internship opportunities in AI engineering or development
 - researching at labs or institutions
